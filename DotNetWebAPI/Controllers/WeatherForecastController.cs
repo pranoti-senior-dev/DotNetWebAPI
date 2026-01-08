@@ -29,5 +29,10 @@ namespace DotNetWebAPI.Controllers
             })
             .ToArray();
         }
+
+        public string GetSummary()
+        {
+            return "Weather Forecast";
+        }
     }
 }
